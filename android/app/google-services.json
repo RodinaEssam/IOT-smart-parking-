@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "247708810592",
+    "firebase_url": "https://smart-parking-f30af-default-rtdb.firebaseio.com",
+    "project_id": "smart-parking-f30af",
+    "storage_bucket": "smart-parking-f30af.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:247708810592:android:cd13b8a6ad56213d823205",
+        "android_client_info": {
+          "package_name": "com.example.flutter_application_1_smartparking"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCD-uxvWT_Gr3PF4PqXr4l7RyOxJu7n3fw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,33 @@
+
+{
+  "parking": {
+    "slots": {
+      "slot_1": {
+        "occupied": false,
+        "distanceCm": 100,
+        "lastSeen": 0
+      },
+      "slot_2": {
+        "occupied": true,
+        "distanceCm": 10,
+        "lastSeen": 0
+      },
+      "slot_3": {
+        "occupied": false,
+        "distanceCm": 150,
+        "lastSeen": 0
+      }
+    },
+    "barrier": {
+      "commands": {
+        "action": "CLOSE"
+      },
+      "status": {
+        "isOpen": false
+      }
+    },
+    "settings": {
+      "distanceThreshold": 20
+    }
+  }
+}
