@@ -1,0 +1,4 @@
+Flutter Smart Parking Project
+GitHub: https://github.com/RodinaEssam/IOT-smart-parking-
+Test Account Email: ADD_TEST_EMAIL_HERE
+Password: Shared speparately for security.
